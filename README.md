@@ -64,4 +64,93 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Toolio is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by founder-collective) and added to the network as a stub for full-pipeline profiling.
+Toolio provides an AI‑powered retail planning platform that helps mid‑market and enterprise retailers with merchandise planning, assortment optimization, allocation, and reporting. The solution combines data‑driven forecasting, intelligent allocation engines, and a suite of analytics tools to improve inventory management, boost sales, and reduce waste. Toolio’s platform is built for scalability and integrates with existing ERP and POS systems, offering a unified view of inventory, sales trends, and supply‑chain insights for better decision‑making across planning, merchandising, and finance teams.
+
+**Areas:** Retail · AI · Planning · Merchandise · Inventory · Analytics
+
+## Toolio on APIs.io
+
+Everything profiled for Toolio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/toolio/](https://apis.io/providers/toolio/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Toolio Domain Security](https://apis.io/security/toolio/toolio-domain-security/)
+- [Toolio Trust Center](https://apis.io/security/toolio/toolio-trust-center/)
+- [Toolio Vulnerability Disclosure](https://apis.io/security/toolio/toolio-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.toolio.com/)
+- [Documentation](https://help.toolio.com/)
+- [Getting started](https://help.toolio.com/en/collections/3260535-getting-started-with-toolio)
+- [Pricing](https://www.toolio.com/plans-pricing)
+- [Security](https://www.toolio.com/security)
+- [Compliance](https://www.toolio.com/security)
+
+## API Evangelist rating
+
+**Kin Score 20.0** — emerging · rubric 0.30.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 31.9 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/toolio/](https://apis.io/providers/toolio/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Toolio: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/toolio/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
